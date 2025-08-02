@@ -1,0 +1,9 @@
+    :root {
+      --color-primary: #4B5563;
+      --color-secondary: #6B7280;
+      --color-accent: #4F46E5;
+      --color-background: #F9FAFB;
+      --color-surface: #FFFFFF;
+      --color-error: #EF4444;
+      --color-success: #10B981;
+    }
